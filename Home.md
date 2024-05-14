@@ -18,9 +18,9 @@ Uitwerking van bovenstaand figuur:
   - infra zonder bebouwd gebied aan weerzijden, dan niet bebouwd gebied
   - infra aan weerszijde bebouwd gebied, dan wordt het bebouwd gebied.
 - stap 5: ingesloten buitengebied
- - niet bebouwd gebied omsloten door bebouwd gebied en < 25 ha, dan bebouwd gebied
- - niet bebouwd gebied omsloten door bebouwd gebied en > 25 ha, dan blijft het niet bebouwd.
- - niet omsloten, dan blijft het niet bebouwd.
+  - niet bebouwd gebied omsloten door bebouwd gebied en < 25 ha, dan bebouwd gebied
+  - niet bebouwd gebied omsloten door bebouwd gebied en > 25 ha, dan blijft het niet bebouwd.
+  - niet omsloten, dan blijft het niet bebouwd.
 - stap 6: postprocessing
 
 
