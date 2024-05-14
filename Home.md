@@ -6,7 +6,11 @@ Uitwerking van bovenstaand figuur:
 - **stap 0: voorbereidingsfase**
   - primair/secundair/buitengebied/infra op basis van BBG en classificering
 - **stap 1: ingesloten secundair bebouwd gebied**
-  - secundair ingesloten door primair: buffer secundair, dan dyna_point, dan kijk of alle punten in de primair poly liggen, dan is ingesloten en wordt het bebouwd.
+  - secundair ingesloten door primair
+   - buffer primair met 16m
+   - Intersect secundair 16m buffer met buitengebied. De resulterende smalle stroken worden gecombineerd met de primair buffer. Want als secundair door infra is afgesloten van buitengebied telt dat ook mee als insluiting.
+   - buffer secundair klein, dan dyna_point, dan kijk of alle punten in de primair combi buffer liggen, dan is ingesloten en wordt het bebouwd.
+   - Secundair dat is grenst aan groot (> 15ha) buitengebied buiten primair gebied, wordt ook als omsloten gezien. **_Dit is een vage regel, verder uitzoeken._**
   - secundair niet ingesloten = de rest
 - **stap 2: rol van de verhardingsgraad**
   - Niet ingesloten secundair gebied, verharding > 30%, dan bebouwd gebied.
