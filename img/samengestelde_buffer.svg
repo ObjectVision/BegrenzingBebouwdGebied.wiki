@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="820" height="300" fill="#ffffff"/>
+  <text x="16" y="26" font-size="16" font-weight="bold" fill="#222">Samengestelde buffer = morfologische closing (+16 m → dissolve → −16 m)</text>
+  <text x="16" y="46" font-size="12" fill="#666">Twee primaire vlakken gescheiden door een smalle strook (&lt; 32 m) groeien aan elkaar; de buitenrand keert terug naar de oorspronkelijke grens.</text>
+
+  <!-- panel 1 -->
+  <g transform="translate(20,70)">
+    <rect x="0" y="0" width="240" height="180" fill="#f7f9fb" stroke="#d0d7de"/>
+    <rect x="30" y="45" width="75" height="90" fill="#d94a38"/>
+    <rect x="128" y="45" width="75" height="90" fill="#d94a38"/>
+    <text x="116" y="160" font-size="11" fill="#444" text-anchor="middle">strook ± 23 m</text>
+    <line x1="105" y1="145" x2="128" y2="145" stroke="#444" stroke-width="1"/>
+    <text x="120" y="20" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">1. uitgangssituatie</text>
+  </g>
+
+  <!-- panel 2 -->
+  <g transform="translate(288,70)">
+    <rect x="0" y="0" width="240" height="180" fill="#f7f9fb" stroke="#d0d7de"/>
+    <!-- buffered shapes (merged) -->
+    <path d="M14,33 h205 a12,12 0 0 1 12,12 v90 a12,12 0 0 1 -12,12 h-205 a12,12 0 0 1 -12,-12 v-90 a12,12 0 0 1 12,-12 z" fill="#f0b8b0" stroke="#c47f74" stroke-dasharray="4 3"/>
+    <rect x="30" y="45" width="75" height="90" fill="#d94a38"/>
+    <rect x="128" y="45" width="75" height="90" fill="#d94a38"/>
+    <text x="120" y="20" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">2. +16 m, daarna dissolve</text>
+    <text x="120" y="172" font-size="11" fill="#666" text-anchor="middle">buffers raken elkaar → één contour</text>
+  </g>
+
+  <!-- panel 3 -->
+  <g transform="translate(556,70)">
+    <rect x="0" y="0" width="240" height="180" fill="#f7f9fb" stroke="#d0d7de"/>
+    <path d="M30,45 h173 v90 h-173 z" fill="#8f2f22"/>
+    <rect x="30" y="45" width="75" height="90" fill="#d94a38"/>
+    <rect x="128" y="45" width="75" height="90" fill="#d94a38"/>
+    <text x="120" y="20" font-size="13" font-weight="bold" fill="#333" text-anchor="middle">3. −16 m (resultaat)</text>
+    <text x="120" y="172" font-size="11" fill="#666" text-anchor="middle">strook opgevuld, buitenrand ongewijzigd</text>
+  </g>
+
+  <text x="16" y="284" font-size="11" fill="#888">Alleen dilateren (+16 m zonder erosie) zou het omliggende buitengebied langs élke rand 16 m weg-eroderen en zo het 25 ha-criterium verstoren.</text>
+</svg>
