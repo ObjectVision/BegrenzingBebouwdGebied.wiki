@@ -13,7 +13,7 @@ Het rapport (inclusief het originele AML-script in bijlage 2) staat in de reposi
 | Meest recente run | **BG2012 landsdekkend: 3.068 kernen, 415.600 ha** |
 | Validatie | 89% van het officiële VROM-BG2000 valt binnen onze BG2012; 86% dekking van de CBS-bevolkingskernen |
 
-![Begrenzing Bebouwd Gebied 2012](img/BG2012_NL.svg)
+![Begrenzing Bebouwd Gebied 2012](img/BG2012_NL.png)
 
 ## Wegwijzer
 

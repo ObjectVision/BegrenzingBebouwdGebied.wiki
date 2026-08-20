@@ -52,7 +52,7 @@ Van 2003 naar 2012 is dat +10,0%, oftewel ~1,07% per jaar — in lijn met het hi
 
 Onderstaande kaart vergelijkt twee runs van deze configuratie (dus zonder methodeverschillen) voor het Amsterdam-venster. Groen is nieuw bebouwd gebied, rood is vervallen.
 
-![Verschil BG2012 t.o.v. BG2000](img/BG2012_vs_BG2000_Amsterdam.svg)
+![Verschil BG2012 t.o.v. BG2000](img/BG2012_vs_BG2000_Amsterdam.png)
 
 De patronen die je hier ziet zijn typerend voor de methodiek en helpen bij interpretatie:
 

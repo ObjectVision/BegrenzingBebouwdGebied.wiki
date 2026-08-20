@@ -49,7 +49,7 @@ Twee onderdelen verdienen toelichting.
 
 Rond het primair gebied wordt een **samengestelde buffer** van 16 m gelegd: een morfologische *closing* (+16 m, dissolve, −16 m). Vlakken die minder dan 2 × 16 = 32 m uit elkaar liggen groeien daardoor aan elkaar, terwijl de buitenrand terugkeert naar de oorspronkelijke grens. Zo is de 32 m-grens uit de methodiek (ongeveer een weg van 2×2 rijstroken) GIS-technisch geoperationaliseerd.
 
-![Samengestelde buffer](img/samengestelde_buffer.svg)
+![Samengestelde buffer](img/samengestelde_buffer.png)
 
 Dit buitengebied wordt vervolgens met die buffercontour doorsneden: smalle stroken buitengebied *tussen* primaire vlakken raken zo losgeknipt van het buitengebied daarbuiten, en worden afzonderlijk op de 25 ha-drempel getoetst — een strook van enkele hectares valt daardoor af, een uitgestrekt grachtenstelsel niet.
 
