@@ -10,10 +10,10 @@ Het rapport (inclusief het originele AML-script in bijlage 2) staat in de reposi
 |---|---|
 | Geïmplementeerd | Stap 0 t/m 6, landsdekkend doorgerekend |
 | Peiljaren beschikbaar | 1996, 2000, 2003, 2006, 2008, 2010, 2012, 2015, 2017 (mutatiebestand BBG) en 2020, 2022 (NBBG-reeks) |
-| Meest recente run | **BG2012 landsdekkend: 3.068 kernen, 415.600 ha** |
+| Meest recente run | **BG2022 landsdekkend: 3.106 kernen, 460.885 ha** (BG2012: 3.068 kernen, 415.600 ha) |
 | Validatie | 89% van het officiële VROM-BG2000 valt binnen onze BG2012; 86% dekking van de CBS-bevolkingskernen |
 
-![Begrenzing Bebouwd Gebied 2012](img/BG2012_NL.png)
+![Begrenzing Bebouwd Gebied 2022](img/BG2022_NL.png)
 
 ## Wegwijzer
 
@@ -29,7 +29,7 @@ Zet het peiljaar en het rekengebied in `cfg/main/ModelParameters.dms`:
 
 ```
 parameter<string> StudyAreaName := 'NL';      // of 'Amsterdam' voor een testgebied
-parameter<string> BBG_Year      := '2012';
+parameter<string> BBG_Year      := '2022';
 ```
 
 en reken het eindresultaat door (schrijft een GeoPackage naar `%LocalDataDir%`):

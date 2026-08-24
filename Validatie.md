@@ -34,9 +34,16 @@ Die 81 zijn geen artefacten maar definitieverschillen. Verreweg de grootste is b
 
 ## Interne consistentie
 
-* `Analysis/Resultaat/FindOverlap` controleert of het eindresultaat overlappende vlakken bevat (dat hoort niet zo te zijn).
-* De kleinste kern in de landelijke BG2012 is exact 5,0 ha — de ondergrens werkt.
-* De grootste kernen zijn in de verwachte volgorde: Amsterdam (14.152 ha), Den Haag, Rotterdam, Eindhoven.
+`Analysis/Resultaat/FindOverlap` controleert of het eindresultaat overlappende vlakken bevat. Op beide landelijke resultaten is dat nagelopen, samen met de geldigheid van de geometrie en de ondergrens:
+
+| | BG2012 | BG2022 |
+|---|---|---|
+| overlappende vlakkenparen | 0 | 0 |
+| ongeldige geometrieën | 0 | 0 |
+| kernen onder 5 ha | 0 | 0 |
+| kleinste kern | 5,0 ha | 5,0 ha |
+
+De grootste kernen staan in de verwachte volgorde. In 2022: Amsterdam (16.818 ha), Den Haag (13.831), Rotterdam (11.803), Utrecht (11.599) en Eindhoven (8.433). Utrecht stijgt daarbij opvallend ten opzichte van 2012 — deels reële groei in de zone Utrecht–Amersfoort, deels een effect van de nieuwe brongeometrie.
 
 ## De reeks
 
@@ -44,9 +51,24 @@ Die 81 zijn geen artefacten maar definitieverschillen. Verreweg de grootste is b
 |---|---|---|---|
 | 2000 | VROM (officieel) | 368.054 ha | 2.814 |
 | 2003 | VROM (officieel) | 377.682 ha | 2.855 |
-| 2012 | **deze implementatie** | **415.600 ha** | **3.068** |
+| 2012 | **deze implementatie** (BBG-reeks) | **415.600 ha** | **3.068** |
+| 2022 | **deze implementatie** (NBBG-reeks) | **460.885 ha** | **3.106** |
 
-Van 2003 naar 2012 is dat +10,0%, oftewel ~1,07% per jaar — in lijn met het historische tempo uit het rapport (4,9% over 1996–2000). Twee kanttekeningen: de laatste stap loopt over een **bronbreuk** (2003 is een VROM-bestand, 2012 een eigen run), en deze implementatie levert systematisch iets minder oppervlak dan VROM (in het Amsterdam-venster −2,2%, vooral door de breed-water-afwijking). De genoemde groei is daarmee eerder een ondergrens dan een precieze meting; voor een methode-consistente reeks kun je 2000 en 2003 met deze configuratie herberekenen.
+Van 2012 naar 2022 komt daar +45.285 ha bij (+10,9%, circa 1,0% per jaar) — al loopt die stap over de trendbreuk 2017–2020, zie hieronder. Van 2003 naar 2012 is dat +10,0%, oftewel ~1,07% per jaar — in lijn met het historische tempo uit het rapport (4,9% over 1996–2000). Twee kanttekeningen: de laatste stap loopt over een **bronbreuk** (2003 is een VROM-bestand, 2012 een eigen run), en deze implementatie levert systematisch iets minder oppervlak dan VROM (in het Amsterdam-venster −2,2%, vooral door de breed-water-afwijking). De genoemde groei is daarmee eerder een ondergrens dan een precieze meting; voor een methode-consistente reeks kun je 2000 en 2003 met deze configuratie herberekenen.
+
+## 2012 → 2022 landsdekkend
+
+![Bebouwd gebied 2022 ten opzichte van 2012](img/BG2022_vs_BG2012_NL.png)
+
+Grijs is het bebouwd gebied van 2012, groen wat erbij komt en rood wat vervalt. Ruwweg 52.000 ha komt erbij en 11.000 ha valt af; netto +45.285 ha. Het patroon is herkenbaar: aangroei aan de randen van vrijwel alle kernen, met de duidelijkste concentraties in de Randstad, rond Utrecht–Amersfoort en in Zuidoost-Brabant.
+
+**Deze vergelijking is niet zuiver.** Tussen 2017 en 2020 stapt de reeks over van het BBG- naar het NBBG-bestand, en dat verschilt op drie punten tegelijk:
+
+1. **andere classificatie** — o.a. agrarisch gesplitst in drie klassen, nieuwe klassen voor metro/sneltram en zonneparken;
+2. **opnieuw ingewonnen geometrie** — vlakgrenzen liggen anders, ook waar niets veranderde;
+3. **andere verhardingskaart** — IMD 2021 in plaats van IMD 2012, uit een nieuwere modelgeneratie.
+
+Van die drie is de verhardingswissel gemeten en klein (0,25% op het Amsterdam-venster, zie [[Bronbestanden]]); de eerste twee zijn niet los te kwantificeren zonder beide bronnen voor hetzelfde peiljaar door te rekenen. Wie de reeks voor monitoring gebruikt, kan 2012→2022 dus als indicatie nemen, maar niet als exacte groeimeting. Het rapport had exact hetzelfde probleem bij de overgang van BS96 naar BBG96 (§3.1).
 
 ## Voorbeeld: 2000 → 2012 in beeld
 

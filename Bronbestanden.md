@@ -19,12 +19,24 @@ Een mutatiebestand bevat één geometrie met per peiljaar een klassekolom, zodat
 
 Copernicus HRL **Imperviousness Density** (IMD): percentage verhard oppervlak per cel, met 254 = unclassifiable en 255 = buiten gebied.
 
-| Peiljaren | Bestand |
-|---|---|
-| t/m 2015 | `Overig/imperviousness_2012_010m_NL_rdc.tif` (IMD 2012, 20 m bron) |
-| 2017 en later | `Overig/imperviousness_2018_010m_NL_rdc.tif` (IMD 2018, 10 m bron) |
+| Peiljaren | Bestand | Bron |
+|---|---|---|
+| t/m 2015 | `Overig/imperviousness_2012_010m_NL_rdc.tif` | IMD 2012, 20 m EU-mozaïek |
+| 2017, 2018 | `Overig/imperviousness_2018_010m_NL_rdc.tif` | IMD 2018, 10 m |
+| 2020 en later | `Overig/imperviousness_2021_010m_NL_rdc.tif` | IMD 2021, 10 m (16 tegels) |
+| *beschikbaar, nog niet in gebruik* | `Overig/imperviousness_2024_010m_NL_rdc.tif` | IMD 2024, 10 m (16 tegels) |
 
-De EU-mozaïeken zijn te downloaden bij de [Copernicus Land Monitoring Service](https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness) (EU-Login vereist) en staan hier als `Overig/Imperviousness/`. Er bestaan referentiejaren 2006, 2009, 2012, 2015, 2018 en 2021; voor de vroege peiljaren kunnen 2006/2009 op dezelfde manier worden toegevoegd.
+De brondata staat bij de [Copernicus Land Monitoring Service](https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness) en in `Overig/Imperviousness/`. Referentiejaren: 2006, 2009, 2012, 2015, 2018, 2021 en 2024; voor de vroege peiljaren kunnen 2006/2009 op dezelfde manier worden toegevoegd.
+
+> **Let op bij het downloaden.** De jaren t/m 2018 komen als één EU-mozaïek via de gewone CLMS-download. De nieuwere jaren (2021, 2024) zijn daar *niet* te vinden: die lopen via **WEkEO** en worden geleverd als losse tegels van 100 × 100 km. Voor Nederland zijn dat er zestien (E38–E41 × N30–N34). Voeg ze samen met een VRT en warp die:
+>
+> ```bash
+> gdalbuildvrt IMD_2021_10m_NL_tiles.vrt CLMS_HRLNVLCC_IMD_S2021_R10m_*.tif
+> ```
+>
+> De VRT is maar enkele tientallen KB — een verwijslijst, geen data. De losse tegels moeten dus blijven staan.
+
+> **Methodische kanttekening.** De lagen van 2021 en 2024 zijn gemaakt met een nieuwere modelgeneratie (U-Net CNN) met naar eigen zeggen betere detectie van lineaire elementen zoals wegen. Dat kan de verhardingsgraad anders uitvallen dan bij 2012/2018. Gemeten effect op het Amsterdam-venster voor peiljaar 2022: met IMD 2018 68&nbsp;kernen / 23.198 ha, met IMD 2021 68 kernen / 23.140 ha — een verschil van 58 ha (0,25%), en licht dempend in plaats van verhogend.
 
 ### Warp-recept
 
